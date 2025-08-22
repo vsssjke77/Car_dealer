@@ -1,0 +1,22 @@
+body{
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+.slick-dots li button:before {
+    font-size: 10px;         /* размер точки */
+    color: white;            /* белый цвет */
+    opacity: 0.5;            /* прозрачность неактивных */
+}
+
+.slick-dots li.slick-active button:before {
+    color: white;
+    opacity: 1;              /* активная ярче */
+    font-size: 12px;         /* чуть больше */
+}
+
+@media (max-width: 768px) {
+  .car-card {
+    font-size: 0.9rem;
+  }
+}
